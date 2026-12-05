@@ -35,7 +35,7 @@ export default async function HomePage() {
 
         {/* Pill badge */}
         <div className="inline-flex items-center gap-2 bg-white border border-green-200 text-green-600 text-xs font-bold px-4 py-1.5 rounded-full mb-7 shadow-sm">
-          🍽️ Built for chefs and catering professionals
+          🍴 Built for home cooks, chefs and catering teams
         </div>
 
         {/* Headline */}
